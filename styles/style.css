@@ -123,6 +123,7 @@ button {
   color: #635bff;
   margin-bottom: 18px;
 }
+
 .hero h1 {
   font-size: 54px;
   line-height: 1.2;
@@ -429,4 +430,27 @@ button {
     flex-wrap: wrap;
     gap: 18px;
   }
+}
+
+.header-right {
+  display: flex;
+  gap: 20px;
+}
+
+.header-right button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#loginBtn {
+  background-color: #635bff;
+  color: #fff;
+}
+
+#registerBtn {
+  background-color: rgb(192, 127, 8);
+  color: #fff;
 }

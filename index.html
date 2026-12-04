@@ -21,11 +21,17 @@
             <a href="./pages/about/about.html">About Us</a>
          </nav>
 
-         <div class="header-actions">
-            <a href="./cart/index.html" class="cart-link">
-               <span>Cart</span>
-               <span class="cart-count" id="cartCount">0</span>
-            </a>
+         <div class="header-right">
+            <a href="./loginAndRegister/login.html"><button onclick="loginBtn()" id="loginBtn">login</button></a>
+            <a href="./loginAndRegister/register.html"><button onclick="registerBtn()"
+                  id="registerBtn">register</button></a>
+
+            <div class="header-actions">
+               <a href="./cart/index.html" class="cart-link">
+                  <span>Cart</span>
+                  <span class="cart-count" id="cartCount">0</span>
+               </a>
+            </div>
          </div>
       </div>
    </header>
@@ -44,7 +50,7 @@
          <p>Find your favorite products at the best prices. Simple shopping, better living.</p>
 
          <div class="search-box">
-            <input type="text" placeholder="Search products..." id="searchBar"/>
+            <input type="text" placeholder="Search products..." id="searchBar" />
 
             <button type="button" id="searchBtn">Search</button>
          </div>
