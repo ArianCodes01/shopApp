@@ -1,0 +1,118 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'poppins', sans-serif;
+}
+
+body {
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: #101014;
+   color: #fff;
+}
+
+.container {
+   width: 100%;
+}
+
+.profile-card {
+   max-width: 420px;
+   margin: auto;
+   padding: 35px;
+   background: #1b1b22;
+   border: 1px solid #30303a;
+   border-radius: 16px;
+}
+
+.profile-header {
+   text-align: center;
+   margin-bottom: 35px;
+}
+
+.avatar {
+   width: 75px;
+   height: 75px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin: 0 auto 18px;
+   border-radius: 50%;
+   background: #30303a;
+   color: #fff;
+   font-size: 30px;
+   font-weight: bold;
+   text-transform: uppercase;
+}
+
+.profile-header h1 {
+   font-size: 25px;
+   margin-bottom: 8px;
+}
+
+.profile-header p {
+   color: #888;
+   font-size: 14px;
+}
+
+.user-info {
+   display: flex;
+   flex-direction: column;
+   gap: 18px;
+}
+
+.info-item {
+   padding: 13px 15px;
+   background: #25252e;
+   border-radius: 9px;
+}
+
+.info-item span {
+   display: block;
+   color: #888;
+   font-size: 12px;
+   margin-bottom: 7px;
+}
+
+.info-item p {
+   font-size: 15px;
+   color: #fff;
+}
+
+.edit-btn {
+   width: 100%;
+   padding: 13px;
+   margin-top: 25px;
+   border: none;
+   border-radius: 9px;
+   background: #fff;
+   color: #111;
+   font-size: 15px;
+   font-weight: bold;
+   cursor: pointer;
+   transition: 0.2s;
+}
+
+.edit-btn:hover {
+   background: #ccc;
+   transform: translateY(-4px);
+}
+
+.logOutBtn{
+   padding: 10px 15px;
+   border: none;
+   border-radius: 9px;
+   background: #fff;
+   color: #111;
+   font-size: 15px;
+   font-weight: bold;
+   cursor: pointer;
+   transition: 0.2s;
+}
+
+.logOutBtn:hover{
+   transform: translateY(-4px);
+   background: #ccc;
+}
