@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Admin Dashboard</title>
+   <link rel="stylesheet" href="./adminProfile.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   <main class="dashboard">
+
+      <header class="topbar">
+         <div class="brand">
+            <div class="brand-icon">A</div>
+            <div>
+               <h2>Admin Panel</h2>
+               <p>Store Management</p>
+            </div>
+         </div>
+
+         <div class="top-actions">
+            <button class="icon-btn" id="settingsBtn" title="Settings">⚙</button>
+            <button class="logout-btn" id="logOutBtn">Log Out ↗</button>
+         </div>
+      </header>
+
+      <section class="welcome-section">
+         <div>
+            <span class="eyebrow">OVERVIEW</span>
+            <h1>Welcome back, <span id="welcomeName">Admin</span>.</h1>
+            <p>Manage your store, products, and account settings.</p>
+         </div>
+
+         <div class="welcome-avatar" id="avatar">A</div>
+      </section>
+
+      <section class="stats-grid">
+         <div class="stat-card">
+            <div class="stat-top">
+               <span>Total Products</span>
+               <span class="stat-icon">▦</span>
+            </div>
+            <h2 id="totalProducts">0</h2>
+            <p>Products in your store</p>
+         </div>
+
+         <div class="stat-card">
+            <div class="stat-top">
+               <span>Total Value</span>
+               <span class="stat-icon">$</span>
+            </div>
+            <h2 id="totalValue">$0</h2>
+            <p>Combined product value</p>
+         </div>
+
+         <div class="stat-card">
+            <div class="stat-top">
+               <span>Admin Status</span>
+               <span class="stat-icon">✓</span>
+            </div>
+            <h2 class="status-text">Active</h2>
+            <p>Your account is active</p>
+         </div>
+      </section>
+
+      <section class="section">
+         <div class="section-heading">
+            <div>
+               <span class="eyebrow">ACCOUNT</span>
+               <h2>Admin Profile</h2>
+               <p>Manage your administrator information.</p>
+            </div>
+            <span class="admin-badge">Administrator</span>
+         </div>
+
+         <div class="profile-layout">
+            <div class="profile-avatar" id="profileAvatar">A</div>
+
+            <div class="profile-details">
+               <div class="detail-item">
+                  <span>First Name</span>
+                  <p id="firstName">arian</p>
+               </div>
+
+               <div class="detail-item">
+                  <span>Email Address</span>
+                  <p id="email">email</p>
+               </div>
+
+               <div class="detail-item">
+                  <span>Password</span>
+                  <p>••••••••••</p>
+               </div>
+
+               <div class="detail-item">
+                  <span>Confirm Password</span>
+                  <p>••••••••••</p>
+               </div>
+
+               <div class="detail-item">
+                  <span>Admin ID</span>
+                  <p id="id">2</p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <section class="section products-section">
+         <div class="section-heading">
+            <div>
+               <span class="eyebrow">INVENTORY</span>
+               <h2>Product Management</h2>
+               <p>Add, edit, and customize your store products.</p>
+            </div>
+
+            <button class="primary-btn" id="addProductBtn">+ Add Product</button>
+         </div>
+
+         <div class="product-form" id="productForm">
+            <div class="form-heading">
+               <div>
+                  <h3 id="formTitle">Add New Product</h3>
+                  <p>Enter your product information below.</p>
+               </div>
+               <button class="close-btn" id="closeFormBtn">✕</button>
+            </div>
+
+            <form id="productFormElement">
+               <input type="hidden" id="productId">
+
+               <div class="form-grid">
+                  <div class="field">
+                     <label for="productName">Product Name</label>
+                     <input type="text" id="productName" placeholder="iPhone 16" required>
+                  </div>
+
+                  <div class="field">
+                     <label for="productBrand">Brand</label>
+                     <input type="text" id="productBrand" placeholder="Apple" required>
+                  </div>
+
+                  <div class="field">
+                     <label for="productPrice">Price ($)</label>
+                     <input type="number" id="productPrice" placeholder="1100" min="0" step="0.01" required>
+                  </div>
+
+                  <div class="field">
+                     <label for="productCategory">Category</label>
+                     <input type="text" id="productCategory" placeholder="Smartphones">
+                  </div>
+
+                  <div class="field full-width">
+                     <label for="productImage">Product Image URL</label>
+                     <input type="url" id="productImage" placeholder="https://example.com/image.jpg">
+                  </div>
+
+                  <div class="field full-width">
+                     <label for="productDescription">Description</label>
+                     <textarea id="productDescription" placeholder="Describe your product..."></textarea>
+                  </div>
+               </div>
+
+               <div class="form-actions">
+                  <button type="button" class="secondary-btn" id="cancelBtn">Cancel</button>
+                  <button type="submit" class="primary-btn" id="saveProductBtn">Save Product</button>
+               </div>
+            </form>
+         </div>
+
+         <div class="products-toolbar">
+            <h3>Your Products <span id="productCount">0</span></h3>
+            <input type="search" id="searchProducts" placeholder="Search products...">
+         </div>
+
+         <div class="products-list" id="productsList">
+            <div class="empty-state">
+               <div>▦</div>
+               <h3>No products yet</h3>
+               <p>Add your first product to get started.</p>
+            </div>
+
+
+            
+
+         </div>
+      </section>
+
+      <footer>
+         <p>Admin Panel <span>•</span> Store Management</p>
+      </footer>
+
+   </main>
+
+
+   <div class="settings-overlay" id="settingsOverlay">
+      <div class="settings-modal">
+
+         <div class="settings-header">
+            <div>
+               <span class="eyebrow">PERSONALIZATION</span>
+               <h2>Dashboard Settings</h2>
+               <p>Customize your admin dashboard.</p>
+            </div>
+
+            <button class="close-btn" id="closeSettingsBtn">✕</button>
+         </div>
+
+         <div class="settings-content">
+
+            <div class="setting-group">
+               <h3>Appearance</h3>
+
+               <label>Theme Mode</label>
+
+               <div class="theme-options">
+                  <button class="theme-option active" data-theme="dark">☾ Dark Mode</button>
+                  <button class="theme-option" data-theme="light">☀ Light Mode</button>
+               </div>
+            </div>
+
+            <div class="setting-group">
+               <h3>Color Customization</h3>
+
+               <div class="color-setting">
+                  <label for="bgColor">Background Color</label>
+                  <input type="color" id="bgColor" value="#101014">
+               </div>
+
+               <div class="color-setting">
+                  <label for="cardColor">Card Color</label>
+                  <input type="color" id="cardColor" value="#1b1b22">
+               </div>
+
+               <div class="color-setting">
+                  <label for="accentColor">Accent Color</label>
+                  <input type="color" id="accentColor" value="#a78bfa">
+               </div>
+
+               <div class="color-setting">
+                  <label for="textColor">Text Color</label>
+                  <input type="color" id="textColor" value="#ffffff">
+               </div>
+            </div>
+
+            <div class="setting-group">
+               <h3>Typography</h3>
+
+               <label for="fontFamily">Font Family</label>
+
+               <select id="fontFamily">
+                  <option value="Inter">Inter</option>
+                  <option value="Arial">Arial</option>
+                  <option value="Poppins">Poppins</option>
+                  <option value="Roboto">Roboto</option>
+                  <option value="Georgia">Georgia</option>
+                  <option value="Verdana">Verdana</option>
+               </select>
+            </div>
+
+            <div class="setting-group">
+               <h3>Display</h3>
+
+               <label for="borderRadius">Card Roundness</label>
+
+               <input type="range" id="borderRadius" min="0" max="30" value="16">
+
+               <p class="range-value">
+                  <span id="radiusValue">16</span>px
+               </p>
+            </div>
+
+         </div>
+
+         <div class="settings-footer">
+            <button class="secondary-btn" id="resetSettingsBtn">Reset</button>
+            <button class="primary-btn" id="saveSettingsBtn">Save Changes</button>
+         </div>
+
+      </div>
+   </div>
+
+
+   <script src="./adminProfile.js"></script>
+</body>
+
+</html>

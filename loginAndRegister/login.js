@@ -5,6 +5,13 @@ let emailInput = document.getElementById('emailInput')
 let passwordInput = document.getElementById('passwordInput')
 let showPasswordBtn = document.getElementById('showPasswordBtn')
 
+window.onload = function(){
+   let userInfo = JSON.parse(localStorage.getItem('user'))
+
+   if(userInfo != null){
+      window.location.href = '../userProfile/userProfile.html'
+   }
+}
 
 loginBtn.onclick = async function (event) {
    event.preventDefault()
@@ -82,7 +89,13 @@ loginBtn.onclick = async function (event) {
    
    localStorage.setItem('user', JSON.stringify(data[0]))
 
-   window.location.href = '../userProfile/userProfile.html'
+   if(data[0].role == 'user'){
+      window.location.href = '../userProfile/userProfile.html'
+   }
+
+   if(data[0].role == 'admin'){
+      window.location.href = '../adminProfile/adminProfile.html'
+   }
 
    clearInputs()
 }
